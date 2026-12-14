@@ -1,0 +1,41 @@
+/* 语音清单 —— 由 gen_voice.py 自动生成，不要手改。
+ * 重新生成：python gen_voice.py
+ * text 是画面上的字幕；音频在 audio/v_<id>.mp3（台词）或 .wav（倒计时节拍） */
+var VOICE = [
+  { id:'start', who:'runner', text:'烫起走！', src:'audio/v_start.mp3', dur:0.66, prio:2, cd:6.00 },
+  { id:'jump', who:'runner', text:'跳咯！', src:'audio/v_jump.mp3', dur:0.54, prio:0, cd:7.00 },
+  { id:'slide', who:'runner', text:'低起脑壳！', src:'audio/v_slide.mp3', dur:0.76, prio:0, cd:7.00 },
+  { id:'chest', who:'runner', text:'巴适！', src:'audio/v_chest.mp3', dur:0.50, prio:1, cd:5.00 },
+  { id:'combo', who:'runner', text:'稳当得很嘛！', src:'audio/v_combo.mp3', dur:0.89, prio:1, cd:6.00 },
+  { id:'burst', who:'runner', text:'爆炒起，莫挡我！', src:'audio/v_burst.mp3', dur:1.32, prio:2, cd:8.00 },
+  { id:'hit', who:'runner', text:'哎哟，扯拐了！', src:'audio/v_hit.mp3', dur:1.21, prio:3, cd:2.20 },
+  { id:'near', who:'runner', text:'烫到脚杆了，搞快点！', src:'audio/v_near.mp3', dur:1.63, prio:3, cd:11.00 },
+  { id:'revive', who:'runner', text:'我又来咯！', src:'audio/v_revive.mp3', dur:0.85, prio:2, cd:4.00 },
+  { id:'dead', who:'runner', text:'糟了，跑不脱了……', src:'audio/v_dead.mp3', dur:1.24, prio:3, cd:4.00 },
+  { id:'best', who:'runner', text:'破纪录咯，雄起！', src:'audio/v_best.mp3', dur:1.33, prio:2, cd:6.00 },
+  { id:'boil', who:'runner', text:'贴到汤跑，才安逸！', src:'audio/v_boil.mp3', dur:1.51, prio:1, cd:16.00 },
+  { id:'n_start', who:'narrator', text:'锅烧开咯，妹儿，快跑噻！', src:'audio/v_n_start.mp3', dur:1.95, prio:1, cd:8.00 },
+  { id:'mile', who:'narrator', text:'一千米咯，雄起！', src:'audio/v_mile.mp3', dur:1.35, prio:1, cd:5.00 },
+  { id:'over_low', who:'narrator', text:'这点路，还没得一碗小面长哦。', src:'audio/v_over_low.mp3', dur:2.20, prio:2, cd:4.00 },
+  { id:'over_mid', who:'narrator', text:'还可以嘛，有点妹儿的架势！', src:'audio/v_over_mid.mp3', dur:1.98, prio:2, cd:4.00 },
+  { id:'over_high', who:'narrator', text:'要得要得，高手在民间哦！', src:'audio/v_over_high.mp3', dur:1.98, prio:2, cd:4.00 },
+  { id:'land_hint', who:'narrator', text:'走到哪儿，就要晓得哪儿的事。', src:'audio/v_land_hint.mp3', dur:1.95, prio:1, cd:6.00 },
+  { id:'street', who:'runner', text:'换条街，接着跑！', src:'audio/v_street.mp3', dur:1.37, prio:1, cd:14.00 },
+  { id:'portal_short', who:'runner', text:'抄个近道！', src:'audio/v_portal_short.mp3', dur:0.76, prio:2, cd:8.00 },
+  { id:'portal_street', who:'runner', text:'穿过去，换条街！', src:'audio/v_portal_street.mp3', dur:1.37, prio:2, cd:8.00 },
+  { id:'oil', who:'runner', text:'打滑了，脚下莫得劲！', src:'audio/v_oil.mp3', dur:1.57, prio:2, cd:5.00 },
+  { id:'nail', who:'runner', text:'扎到脚杆了！', src:'audio/v_nail.mp3', dur:0.95, prio:2, cd:5.00 },
+  { id:'hole', who:'runner', text:'踩空咯！', src:'audio/v_hole.mp3', dur:0.70, prio:2, cd:5.00 },
+  { id:'press', who:'runner', text:'遭锤了一哈，眼睛花！', src:'audio/v_press.mp3', dur:1.64, prio:3, cd:5.00 },
+  { id:'zip', who:'runner', text:'抓稳当，梭过去！', src:'audio/v_zip.mp3', dur:1.32, prio:2, cd:6.00 },
+  { id:'chest5', who:'narrator', text:'今天手气恁个好哦！', src:'audio/v_chest5.mp3', dur:1.49, prio:1, cd:12.00 },
+  { id:'duo_hit', who:'narrator', text:'队友扯拐咯，汤追上来了！', src:'audio/v_duo_hit.mp3', dur:1.87, prio:2, cd:10.00 },
+  { id:'km3', who:'narrator', text:'三千米咯，还稳得起！', src:'audio/v_km3.mp3', dur:1.61, prio:1, cd:20.00 },
+  { id:'km5', who:'narrator', text:'五千米咯，脚杆还硬不？', src:'audio/v_km5.mp3', dur:1.73, prio:1, cd:20.00 },
+  { id:'exit', who:'narrator', text:'收工咯，明天再来耍！', src:'audio/v_exit.mp3', dur:1.66, prio:2, cd:4.00 },
+  { id:'cd3', who:'narrator', text:'三', src:'audio/v_cd3.wav', dur:0.15, prio:3, cd:0.20 },
+  { id:'cd2', who:'narrator', text:'二', src:'audio/v_cd2.wav', dur:0.15, prio:3, cd:0.20 },
+  { id:'cd1', who:'narrator', text:'一', src:'audio/v_cd1.wav', dur:0.15, prio:3, cd:0.20 },
+];
+
+module.exports = { VOICE: VOICE };

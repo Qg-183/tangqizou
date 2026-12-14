@@ -1,0 +1,6 @@
+# Local and private WeChat Developer Tools settings
+project.private.config.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

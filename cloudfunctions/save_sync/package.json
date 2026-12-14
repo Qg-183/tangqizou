@@ -1,0 +1,9 @@
+{
+  "name": "save_sync",
+  "version": "1.0.0",
+  "description": "云端存档读写（按 openid 隔离）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

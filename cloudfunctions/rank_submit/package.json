@@ -1,0 +1,9 @@
+{
+  "name": "rank_submit",
+  "version": "1.0.0",
+  "description": "提交成绩并返回我的全服排名",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
